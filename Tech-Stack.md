@@ -1,8 +1,8 @@
 ## Back-end tech stack
--JS
--DB: tbd
+* JS
+* DB: tbd
 
 ##Front-end tech stack
--JS
- ->jQuery
- ->Bootstrap
+* JS
+* jQuery
+* Bootstrap
