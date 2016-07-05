@@ -1,3 +1,3 @@
-# First sektch
+## First sektch
 
-# Final GUI
+## Final GUI
